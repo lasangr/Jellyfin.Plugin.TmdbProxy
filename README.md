@@ -56,12 +56,12 @@ dotnet build -c Release
 
 1. Open **Dashboard → Plugins → Repositories**.
 2. Add this repository URL:
-   `https://raw.githubusercontent.com/dmdymov/Jellyfin.Plugin.TmdbProxy/main/manifest.json`
+   `https://raw.githubusercontent.com/lasangr/Jellyfin.Plugin.TmdbProxy/main/manifest.json`
 3. Open the **Catalog** tab, find **TMDB Proxy** and install version `1.1.0.0` (Jellyfin 12.4+).
 4. Restart Jellyfin if prompted.
 
 The plugin package is published at
-`https://github.com/dmdymov/Jellyfin.Plugin.TmdbProxy/releases`.
+`https://github.com/lasangr/Jellyfin.Plugin.TmdbProxy/releases`.
 
 ### Manually
 
