@@ -1,0 +1,20 @@
+[
+  {
+    "guid": "5074745e-45d8-40f7-bd43-2a54fa1df5a0",
+    "name": "TMDB Proxy",
+    "overview": "Routes TMDB requests through a configured proxy",
+    "description": "Routes api.tmdb.org, image.tmdb.org, images.tmdb.org and api.themoviedb.org through an HTTP/HTTPS/SOCKS5 proxy; all other Jellyfin traffic goes direct.",
+    "owner": "dmdymov",
+    "category": "General",
+    "versions": [
+      {
+        "version": "1.1.0.0",
+        "changelog": "Build for Jellyfin 12.4 (.NET 10).",
+        "targetAbi": "12.4.0.0",
+        "sourceUrl": "https://github.com/dmdymov/Jellyfin.Plugin.TmdbProxy/releases/download/v1.1.0.0/Jellyfin.Plugin.TmdbProxy_1.1.0.0.zip",
+        "checksum": "f4b7c8b38198003f17605d532a3da944",
+        "timestamp": "2026-12-28T18:51:09Z"
+      }
+    ]
+  }
+]

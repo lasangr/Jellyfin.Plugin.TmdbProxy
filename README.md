@@ -41,28 +41,34 @@ Basic/Digest proxy auth challenges.
 
 ## Build
 
-Requires the .NET 9 SDK.
+Targets Jellyfin 12.4 / .NET 10. Requires the .NET 10 SDK.
 
 ```bash
 dotnet build -c Release
 ```
 
-Match `Jellyfin.Controller`/`Jellyfin.Model` package versions in the
-`.csproj` to your server's Jellyfin version before building.
+`Jellyfin.Controller`/`Jellyfin.Model` are pinned to `12.4.0` in the
+`.csproj`; `targetAbi` in `manifest.json` is `12.4.0.0`.
 
 ## Install
 
-Copy the built DLL(s) from `bin/Release/net9.0/` into:
+### Via plugin repository (recommended)
 
-```
-/var/lib/jellyfin/plugins/TmdbProxy_1.0.0.0/
-```
+1. Open **Dashboard → Plugins → Repositories**.
+2. Add this repository URL:
+   `https://raw.githubusercontent.com/dmdymov/Jellyfin.Plugin.TmdbProxy/main/manifest.json`
+3. Open the **Catalog** tab, find **TMDB Proxy** and install version `1.1.0.0` (Jellyfin 12.4+).
+4. Restart Jellyfin if prompted.
 
-then:
+The plugin package is published at
+`https://github.com/dmdymov/Jellyfin.Plugin.TmdbProxy/releases`.
 
-```bash
-sudo systemctl restart jellyfin
-```
+### Manually
+
+Copy `Jellyfin.Plugin.TmdbProxy.dll` from `bin/Release/net10.0/` into
+`<plugins dir>/TmdbProxy_1.1.0.0/` (`%ProgramData%\Jellyfin\Server\plugins`
+for tray installs on Windows, `/var/lib/jellyfin/plugins/` on Linux),
+then restart Jellyfin.
 
 Configure proxy type, host, port, and optional credentials under
 **Dashboard → Plugins → TMDB Proxy**.
