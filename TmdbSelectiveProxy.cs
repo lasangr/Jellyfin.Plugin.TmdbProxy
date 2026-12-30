@@ -1,7 +1,4 @@
-using System;
-using System.Collections.Generic;
 using System.Net;
-using Jellyfin.Plugin.TmdbProxy.Configuration;
 
 namespace Jellyfin.Plugin.TmdbProxy
 {
